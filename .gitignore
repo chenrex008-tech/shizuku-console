@@ -1,0 +1,12 @@
+.gradle/
+local.properties
+**/build/
+*.iml
+.idea/
+captures/
+*.apk
+*.aab
+*.keystore
+*.jks
+shizuku-bridge.json
+.env
