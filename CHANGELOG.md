@@ -11,6 +11,7 @@
 - Added `ping`, `exec --json`, `exec --timeout`, stdin scripts and `upload` to `tools/shizuku`
 - Added automatic metadata write to `/sdcard/Download/DSH-Go/shizuku-bridge.json`
 - Added boot receiver and binder listeners for reconnection
+- Documented the dsh-go full-automation / temporary-root workflow and added a direct release download section
 
 ## v1.2 - 2026-12-18
 
